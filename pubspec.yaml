@@ -2,9 +2,9 @@
 name: super_dates
 description: "A minimal typesafe DateTime API extension for Dart."
 version: 1.0.0
-homepage: https://github.com/superlistapp/super_dates
-repository: https://github.com/superlistapp/super_dates
-issue_tracker: https://github.com/superlistapp/super_dates/issues
+homepage: https://github.com/CillianMyles/super_dates
+repository: https://github.com/CillianMyles/super_dates
+issue_tracker: https://github.com/CillianMyles/super_dates/issues
 
 environment:
   sdk: ^3.7.2
