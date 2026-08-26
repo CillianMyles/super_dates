@@ -1,3 +1,5 @@
+
+
 # SuperDates ⏱️
 
 **Stop time/timezone bugs before they happen**. SuperDates has three different temporal types for three different needs:
@@ -72,7 +74,7 @@ print(logEntry.toIso8601String()); // 2025-05-28T14:30:00.000Z
 ## Motivation
 Dates and date-times are different things. 
 
-When you're working with a date, it should contain nothing more than a year, a month, and a day. Done. As soon as there is any time component, or worse yet a timezeone, whether explicit or implicit, you have sowned the seeds of your own demise. You will hate yourself later for having to debug a timezone issue for a date field. Trust me. I have that t-shirt!
+When you're working with a date, it should contain nothing more than a year, a month, and a day. Done. As soon as there is any time component, or worse yet a timezone, whether explicit or implicit, you have sowned the seeds of your own demise. You will hate yourself later for having to debug a timezone issue for a date field. Trust me. I have that t-shirt!
 
 Within date-times, there are further sub-divisions you can make. Date-times based in the local timezone are useful for user facing timestamps, while utc-based date-times are useful when people with different timezones need to collaborate.
 
